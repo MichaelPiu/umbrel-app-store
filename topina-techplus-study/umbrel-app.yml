@@ -1,0 +1,26 @@
+manifestVersion: 1
+id: topina-techplus-study
+category: files
+name: Tech+ Study
+version: "1.0.0"
+tagline: Studia CompTIA Tech+ con PDF, riassunti, quiz e un tutor AI
+description: >-
+  Webapp di studio per la certificazione CompTIA Tech+ (FC0-U71).
+  Legge la guida in PDF con un indice cliccabile per capitoli e sezioni, mostra a destra
+  il riassunto di ogni capitolo, tiene traccia dei progressi con una barra di avanzamento e
+  richiede il superamento di un quiz per sbloccare il capitolo successivo. Include un
+  taccuino per note e appunti per capitolo/argomento, ricerca full-text, tema chiaro/scuro e
+  un popup con Claude (serve una API key Anthropic) per farti spiegare i concetti mentre studi.
+developer: Topina
+website: ""
+dependencies: []
+repo: ""
+support: ""
+port: 3000
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: Topina
+submission: ""
+releaseNotes: ""

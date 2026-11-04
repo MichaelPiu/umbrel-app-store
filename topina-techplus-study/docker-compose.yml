@@ -9,7 +9,7 @@ services:
 
   web:
     # Immagine pubblicata dal workflow GitHub del repository MichaelPiu/techplus-study
-    image: ghcr.io/michaelpiu/techplus-study:1.0.0
+    image: ghcr.io/michaelpiu/techplus-study:1.1.0
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 1m

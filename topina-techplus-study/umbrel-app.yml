@@ -11,16 +11,16 @@ description: >-
   richiede il superamento di un quiz per sbloccare il capitolo successivo. Include un
   taccuino per note e appunti per capitolo/argomento, ricerca full-text, tema chiaro/scuro e
   un popup con Claude (serve una API key Anthropic) per farti spiegare i concetti mentre studi.
-developer: Topina
-website: ""
+developer: MichaelPiu
+website: "https://github.com/MichaelPiu/techplus-study"
 dependencies: []
-repo: ""
-support: ""
+repo: "https://github.com/MichaelPiu/techplus-study"
+support: "https://github.com/MichaelPiu/techplus-study/issues"
 port: 3000
 gallery: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
-submitter: Topina
+submitter: MichaelPiu
 submission: ""
 releaseNotes: ""

@@ -5,7 +5,7 @@ Contiene l'app **Tech+ Study** (`topina-techplus-study`).
 ## Prima di usarlo
 
 1. Nel repository `MichaelPiu/techplus-study` lancia il workflow *Build & push Docker image* (tab **Actions**) per pubblicare
-   `ghcr.io/michaelpiu/techplus-study:1.0.0`, poi rendi pubblico il package (GitHub → Packages → impostazioni → visibilità).
+   `ghcr.io/michaelpiu/techplus-study:1.2.0`, poi rendi pubblico il package (GitHub → Packages → impostazioni → visibilità).
 2. Pubblica questo repository come `MichaelPiu/umbrel-app-store`.
 
 ## Aggiungerlo a Umbrel
